@@ -1,0 +1,7 @@
+-- Name: 
+-- 
+-- CS364 Homework 3 - zookeeper database query
+-- these queries will run when connected to the zookeeper database
+--
+-- DOCUMENTATION: 
+-- 
